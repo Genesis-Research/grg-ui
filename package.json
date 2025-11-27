@@ -34,7 +34,7 @@
 		"@analogjs/vite-plugin-angular": "1.19.3",
 		"@angular/animations": "19.2.8",
 		"@angular/cdk": "19.2.2",
-		"@angular/common": "19.2.8",
+		"@angular/common": "19.2.16",
 		"@angular/compiler": "19.2.8",
 		"@angular/core": "19.2.8",
 		"@angular/forms": "19.2.8",
